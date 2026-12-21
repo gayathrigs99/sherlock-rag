@@ -1,0 +1,51 @@
+Q1. Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+
+Ans: The assistant working at Jabez Wilson's pawnshop was Vincent Spaulding. His real identity is that he is actually a criminal named John Clay, who was using the position to facilitate a robbery. (Source: The Red-Headed League — Holmes Investigates)
+
+  Sources:
+    - The Red-Headed League — Introduction
+    - The Red-Headed League — Holmes Investigates
+    - The Red-Headed League — The Strange Work
+  Latency: 3223ms
+
+Q2. What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+
+Ans: Julia Stoner was killed by a snake that had been trained by Doctor Roylott to climb the bell-rope through the ventilator and bite her while she lay in bed. The method was discovered when Holmes noted that the bed was bolted in position, preventing Julia from moving out of the snake's reach, and he observed the peculiarities of the bell-rope and ventilator in Julia's room. The snake's bite left no visible mark due to its tiny puncture and quick action. (Source: The Adventure of the Speckled Band — The Explanation)
+
+  Sources:
+    - The Adventure of the Speckled Band — Helen's Predicament
+    - The Adventure of the Speckled Band — The Explanation
+    - The Adventure of the Speckled Band — Holmes Investigates
+  Latency: 2911ms 
+
+Q3. How did the Blue Carbuncle end up inside a goose, and who was responsible for stealing it?
+
+Ans: The Blue Carbuncle ended up inside a goose because it was embedded in the bird's crop when Peterson and his wife were preparing it for the table. Peterson discovered the gemstone while preparing the goose and rushed to inform Holmes. The gemstone was recognized by Holmes as the Blue Carbuncle of the Countess of Morcar, which had been stolen five days earlier from her bedroom at the Hotel Cosmopolitan. The person responsible for stealing it was James Ryder, an attendant at the hotel, who had given evidence during the investigation into the theft (The Adventure of the Blue Carbuncle — The Carbuncle and The Theft at the Cosmopolitan).
+
+  Sources:
+    - The Adventure of the Blue Carbuncle — The Carbuncle
+    - The Adventure of the Blue Carbuncle — The Theft at the Cosmopolitan
+    - The Adventure of the Blue Carbuncle — Tracing Henry Baker
+  Latency: 3121ms
+
+Q4. What was Colonel Lysander Stark actually using the hydraulic press for, and how did Holmes identify the country house?
+
+Ans: Colonel Lysander Stark was actually using the hydraulic press to stamp counterfeit half-crowns from a base alloy of nickel and tin. Holmes identified the country house by confirming that the "hydraulic press" was not used for its stated purpose of compressing fuller's earth, but rather for the counterfeiting operation, as evidenced by the residue found on the press floor. This deduction was confirmed when they found the operation at Beechmoor. (Source: The Adventure of the Engineer's Thumb — The Coining Operation)
+
+  Sources:
+    - The Adventure of the Engineer's Thumb — The Mysterious Engagement
+    - The Adventure of the Engineer's Thumb — The Coining Operation
+    - The Adventure of the Engineer's Thumb — The Coining Operation
+  Latency: 3131ms
+Q5. How did Irene Adler outsmart Holmes, and what happened to the compromising photograph?
+
+Ans: Irene Adler outsmarted Sherlock Holmes by successfully hiding the compromising photograph he was trying to retrieve. During Holmes's plan to expose the hiding place of the photograph, she cleverly anticipated his actions. When Holmes created a false alarm of fire, Adler retrieved the photograph from its hiding place, but instead of leaving it there, she took it with her when she left for the Continent, never to return. In its place, she left a photograph of herself and a letter addressed to Holmes, stating, "To be left till called for." This demonstrated her intelligence and resourcefulness, ultimately allowing her to keep the photograph safe from Holmes. 
+
+(Source: A Scandal in Bohemia — Irene Adler Wins)
+
+  Sources:
+    - A Scandal in Bohemia — The Smoke and Fire Plan
+    - A Scandal in Bohemia — Irene Adler Wins
+    - A Scandal in Bohemia — The Execution
+  Latency: 3597ms
+

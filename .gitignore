@@ -1,0 +1,39 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+  
+# Python environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+  
+# Test and lint caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+  
+# Logs and local vector-store data
+*.log
+qdrant_storage/
+
+.bash_history
+.bashrc
+.claude.json
+
+# Local user and tool configuration
+/.gitconfig
+/.claude/
+/.config/
+/.copilot/
+/.dbclient/
+/.local/
+/.npm/
+/.voc/
+
