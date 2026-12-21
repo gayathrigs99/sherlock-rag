@@ -17,3 +17,6 @@ I would validate the Qdrant endpoint before loading and chunking the corpus, and
 ## One surprise
 
 The pipeline’s progress output made it easy to see that preprocessing and persistence are separate failure boundaries. Seeing all five documents chunk successfully was reassuring, but it did not mean the RAG index was ready. The later validation run confirmed the end-to-end flow, while also showing that successful retrieval and plausible citations do not guarantee every detail in a generated answer is correct.
+
+
+Github Repository link: https://github.com/gayathrigs99/sherlock-rag
